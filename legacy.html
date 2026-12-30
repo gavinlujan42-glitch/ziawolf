@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070706">
+  <meta name="description" content="ZiaWolf is a New Mexico-born Agile AI software factory for government, infrastructure and regulated industries.">
+  <title>ZiaWolf | Agile AI Software Factory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIINfQ3yn0p/WxLvTUqPP2ZMU4zMZtYkzM=" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="geogis.css">
+<style id="ziawolf-way-style">
+.zw-doctrine{--zw-gold:#e4ad43;--zw-turq:#52e2d0;position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);gap:clamp(2rem,6vw,7rem);padding:clamp(4.5rem,9vw,9rem) clamp(1.25rem,7vw,8rem);background:radial-gradient(circle at 15% 20%,rgba(82,226,208,.12),transparent 30%),linear-gradient(135deg,#05090c,#0b171b 58%,#120d09);color:#f4ead7;border-block:1px solid rgba(228,173,67,.35);isolation:isolate}.zw-doctrine:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 79px,rgba(255,255,255,.025) 80px),repeating-linear-gradient(0deg,transparent 0 79px,rgba(255,255,255,.02) 80px);z-index:-2}.zw-doctrine:after{content:"THE WAY IS THE WORK";position:absolute;right:-.08em;bottom:-.18em;font:700 clamp(3.5rem,10vw,10rem)/1 sans-serif;letter-spacing:-.06em;color:rgba(255,255,255,.025);white-space:nowrap;z-index:-1}.zw-copy{max-width:760px}.zw-kicker{margin:0 0 1.2rem!important;color:var(--zw-turq)!important;font:700 .72rem/1.4 ui-monospace,monospace!important;letter-spacing:.22em;text-transform:uppercase}.zw-doctrine h2{margin:0;color:#fff;font:400 clamp(3.2rem,7vw,7.8rem)/.88 Georgia,serif;letter-spacing:-.055em}.zw-doctrine blockquote{margin:2rem 0 1.3rem;padding-left:1.2rem;border-left:2px solid var(--zw-gold);color:var(--zw-gold);font:italic 400 clamp(1.25rem,2.2vw,2rem)/1.35 Georgia,serif}.zw-copy>p:not(.zw-kicker){max-width:650px;color:#aebfc0;font:400 1rem/1.8 system-ui,sans-serif}.zw-links{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:2rem}.zw-links a{padding:.65rem .85rem;border:1px solid rgba(82,226,208,.3);color:#bcefe8!important;text-decoration:none!important;font:700 .65rem/1 ui-monospace,monospace;letter-spacing:.12em;background:rgba(0,0,0,.25)}.zw-links a:hover{border-color:var(--zw-gold);color:var(--zw-gold)!important}.zw-cards{display:grid;align-content:center;gap:1rem}.zw-cards article{position:relative;padding:1.5rem 1.5rem 1.5rem 4.6rem;border:1px solid rgba(255,255,255,.1);background:linear-gradient(100deg,rgba(255,255,255,.055),rgba(255,255,255,.015));backdrop-filter:blur(8px)}.zw-cards span{position:absolute;left:1.35rem;top:1.45rem;color:var(--zw-gold);font:700 .72rem ui-monospace,monospace}.zw-cards h3{margin:0 0 .55rem;color:#fff;font:700 .78rem/1.2 ui-monospace,monospace;letter-spacing:.16em}.zw-cards p{margin:0;color:#9fb0b1;font:400 .88rem/1.65 system-ui,sans-serif}.zw-sun{position:absolute;width:180px;height:180px;right:5%;top:7%;opacity:.12;z-index:-1}.zw-sun i{position:absolute;inset:52px;border:2px solid var(--zw-gold);border-radius:50%}.zw-sun:before,.zw-sun:after,.zw-sun b:before,.zw-sun b:after{content:"";position:absolute;background:var(--zw-gold)}.zw-sun:before{width:100%;height:2px;top:50%}.zw-sun:after{height:100%;width:2px;left:50%}.zw-sun b:before{width:70%;height:2px;top:50%;left:15%;transform:rotate(45deg)}.zw-sun b:after{height:70%;width:2px;left:50%;top:15%;transform:rotate(45deg)}@media(max-width:850px){.zw-doctrine{grid-template-columns:1fr}.zw-doctrine h2{font-size:clamp(3rem,15vw,5.4rem)}}
+</style>
+<link rel="stylesheet" href="assets/site-compliance.css?v=20260910-1"><script defer src="assets/site-compliance.js?v=20260910-1"></script></head>
+<body><div style="background:#2b1c0c;color:#fff;padding:.8rem 1rem;border-bottom:2px solid #ff9f43;font:700 .8rem system-ui">09 SEP 2026 · 14:58 MDT · SEC INTEL: Meta’s reported consequential-action assistant raises authority-boundary requirements; Analog Devices’ Alif acquisition expands edge-AI supply-chain governance. <a style="color:#fff" href="https://gavinlujan.com/threat-intel-latest.html">Read the brief →</a></div><div style="background:#2b1c0c;color:#fff;padding:.8rem 1rem;border-bottom:2px solid #ff9f43;font:700 .8rem system-ui">09 SEP 2026 · 05:59 MDT · SEC INTEL: Google’s Finland program and OpenAI–Samsung chip cooperation expand the planned AI/HPC layer. Active MikroTik exploitation and Boston Scientific recovery remain the cyber priorities. <a style="color:#fff" href="https://gavinlujan.com/threat-intel-latest.html">Read the brief →</a></div><div style="background:#2b1c0c;color:#fff;padding:.8rem 1rem;border-bottom:2px solid #ff9f43;font:700 .8rem system-ui">08 SEP 2026 · 15:01 MDT · SEC INTEL: Amazon–Qualcomm custom-chip commitments and South Korea’s 25–30 GW AI-demand forecast expand the infrastructure picture. They remain planning signals, not installed compute. <a style="color:#fff" href="https://gavinlujan.com/threat-intel-latest.html">Read the brief →</a></div><div style="background:#351413;color:#fff;padding:.8rem 1rem;border-bottom:2px solid #ff6259;font:700 .8rem system-ui">08 SEP 2026 · 05:57 MDT · SEC INTEL: Boston Scientific confirms operational disruption from a cyber incident; active MikroTik exploitation remains urgent. AI/HPC capacity claims remain separated into operational, contracted and developing layers. <a style="color:#fff" href="https://gavinlujan.com/threat-intel-latest.html">Read the brief →</a></div>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="masthead">
+    <a class="wordmark" href="#top"><span class="mark">Z</span> ZIA<span>WOLF</span></a>
+    <nav aria-label="Primary navigation">
+      <a href="#factory">Factory</a><a href="#products">Products</a><a href="sec-intel.html">SEC INTEL</a><a href="#tips">Tips</a><a href="#trust">Trust</a><a href="#challenge">Start a pilot</a>
+    </nav>
+    <div class="live"><i></i> HIGH DESERT / ONLINE</div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">ZiaWolf Technology Studio · Bernalillo · New Mexico</p>
+          <h1>Government systems,<br><em>rebuilt with intent.</em></h1>
+          <p class="dek">An Agile AI software factory combining accountable human leadership with specialized AI production teams—built for government, infrastructure and regulated work.</p>
+          <div class="actions"><a href="#factory">Tour the factory <span>↘</span></a><a class="ghost" href="#challenge">Bring us a challenge</a></div>
+        </div>
+        <aside class="telemetry" aria-label="ZiaWolf system telemetry">
+          <p>ZIAIQ // FACTORY TELEMETRY</p>
+          <dl><div><dt>HUMAN AUTHORITY</dt><dd>REQUIRED</dd></div><div><dt>SECURE SDLC</dt><dd>ACTIVE</dd></div><div><dt>PROVENANCE</dt><dd>CAPTURED</dd></div><div><dt>DELIVERY MODEL</dt><dd>AGILE</dd></div></dl>
+          <small>WE PROTECT WHAT MATTERS · VERIFY EVERYTHING · BUILD WITH INTENT</small>
+        </aside>
+      </div>
+      <div class="mountain" aria-hidden="true"></div>
+    </section>
+
+    <section class="manifesto" id="network">
+      <p class="section-no">01 / The Mission</p>
+      <blockquote>“AI supplies velocity. People retain authority.”</blockquote>
+      <div class="manifesto-copy"><p>ZiaWolf turns public-service challenges into secure, usable digital products. We map the real work, build alongside the people who perform it and measure success against mission outcomes.</p><p>Every agent has a named human counterpart. Every release passes an accountable human gate.</p></div>
+    </section>
+
+    <section class="factory factory-pipeline" id="factory">
+      <div class="section-head"><p class="section-no">02 / ZIAIQ Factory</p><h2>From field reality<br>to working software.</h2><p>One traceable delivery system.<br>Eight accountable gates.</p></div>
+      <div class="pipeline" id="pipeline" aria-label="Agile AI production pipeline"></div>
+      <div class="pipeline-detail" id="pipelineDetail" aria-live="polite"><span>01 / DISCOVER</span><strong>Start with the people doing the work.</strong><p>Interview users, observe the actual process and convert friction into measurable outcomes.</p><small>HUMAN GATE · PRODUCT OWNER</small></div>
+    </section>
+
+    <section class="projects" id="products">
+      <div class="section-head"><p class="section-no">03 / Product Constellation</p><h2>One factory.<br>Serious missions.</h2><p>Reusable capabilities, composed around agency needs.</p></div>
+      <div class="project-grid">
+        <article class="project feature" data-code="WATER / AI / GIS">
+          <div class="project-top"><span>WATER ADMINISTRATION</span><i>FLAGSHIP</i></div>
+          <h3>Water intelligence,<br>made operational.</h3>
+          <p>Rights, permitting, documents, spatial intelligence, field operations and Water Scribe—built as a trusted operating layer for public water administration.</p>
+          <a href="https://github.com/gavinlujan42-glitch/HYDROS" target="_blank" rel="noopener">View working program ↗</a>
+        </article>
+        <article class="project" data-code="RISK / ZERO TRUST / GRC">
+          <div class="project-top"><span>ZIAWOLF SENTINEL</span><i>TRUST</i></div>
+          <h3>Security that<br>ships with the work.</h3>
+          <p>vCISO operations, NIST-aligned risk, control evidence, threat modeling and executive posture—integrated throughout delivery.</p>
+          <a href="#trust">Inspect trust controls ↘</a>
+        </article>
+        <article class="project" data-code="WATER / CLOUD / DATA">
+          <div class="project-top"><span>ZIAWOLF CIVIC</span><i>SERVICE</i></div>
+          <h3>Public workflows,<br>without the maze.</h3>
+          <p>Permitting, licensing, case management, citizen assistance and accessible digital services designed around outcomes.</p>
+          <a href="#challenge">Start a civic pilot ↘</a>
+        </article>
+        <article class="project" data-code="CYBER / CLOUD / GOV">
+          <div class="project-top"><span>ZIAWOLF ARCHIVE</span><i>KNOWLEDGE</i></div>
+          <h3>Records that<br>can explain themselves.</h3>
+          <p>Document intelligence, records management, search, provenance and institutional knowledge with human-verifiable answers.</p>
+          <a href="#challenge">Map your records ↘</a>
+        </article>
+        <article class="project" data-code="AI / AGENTS / DELIVERY">
+          <div class="project-top"><span>ZIAWOLF ATLAS</span><i>SPATIAL</i></div>
+          <h3>Place-aware<br>decision systems.</h3>
+          <p>GIS, infrastructure, resources and operational telemetry presented as a coherent decision picture.</p>
+          <a href="#geogis">Open GeoGIS prototype ↘</a>
+        </article>
+        <article class="project" data-code="MEDIA / NM / FIELD">
+          <div class="project-top"><span>ZIAWOLF COMMAND</span><i>EXEC</i></div>
+          <h3>Governance with<br>a pulse.</h3>
+          <p>Executive scorecards, program health, decisions, dependencies and risk—without losing the human story behind the metrics.</p>
+          <a href="#challenge">Design a command view ↘</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="geogis" id="geogis">
+      <div class="section-head geo-head"><p class="section-no">04 / Atlas Prototype</p><h2>See the<br>whole network.</h2><p>Fiber · LEO · ISP · NOC/SOC<br><span class="prototype-flag">PROTOTYPE TELEMETRY</span></p></div>
+      <div class="geo-shell">
+        <aside class="geo-rail left-rail">
+          <div class="rail-title"><span class="pulse-dot"></span>NOC // NETWORK</div>
+          <div class="metric"><span>FIBER SOURCE</span><strong>OBAE / FCC</strong><small>PUBLIC DATA</small></div>
+          <div class="metric"><span>LEO TELEMETRY</span><strong>NO LIVE FEED</strong><small>OPERATOR AUTH REQUIRED</small></div>
+          <div class="metric"><span>ACTIVE OUTAGES</span><strong>—</strong><small>NO VERIFIED FEED</small></div>
+          <div class="metric"><span>MAP STATE</span><strong>READY</strong><small>35.1°N / 106.0°W</small></div>
+          <div class="layer-controls"><p>LAYERS</p><label><input type="checkbox" data-layer="fiber" checked><i class="key fiber-key"></i>Fiber corridors*</label><label><input type="checkbox" data-layer="leo" checked><i class="key leo-key"></i>LEO zones*</label><label><input type="checkbox" data-layer="outage" checked><i class="key outage-key"></i>Outage scenarios*</label><small>* Schematic / simulated until an authoritative GIS or telemetry feed is connected.</small></div>
+        </aside>
+        <div class="map-stage"><div class="map-banner"><span>NEW MEXICO // CONNECTIVITY OPERATIONS PICTURE</span><span id="mapClock">UTC --:--:--</span></div><div id="nmMap" role="application" aria-label="Interactive New Mexico connectivity operations map"></div><div class="map-corner"><b>ZIAWOLF // GEOGIS</b><span>UNCLASSIFIED · PROTOTYPE</span></div></div>
+        <aside class="geo-rail right-rail">
+          <div class="rail-title"><span class="shield">◇</span>SOC // SECURITY</div>
+          <div class="metric"><span>SECURITY FEED</span><strong>NO LIVE FEED</strong><small>SIEM / EDR READY</small></div><div class="metric"><span>EDGE EVENTS</span><strong>—</strong><small>AWAITING SOURCE</small></div><div class="metric"><span>THREAT POSTURE</span><strong>MONITOR</strong><small>PROTOTYPE STATE</small></div>
+          <div class="incident-stack"><p>SCENARIO QUEUE</p><button class="incident" data-focus="abq"><i class="sev amber"></i><span><b>FIBER DEGRADATION</b><small>I-25 / CENTRAL · SIMULATED</small></span></button><button class="incident" data-focus="gallup"><i class="sev red"></i><span><b>BACKHAUL LOSS</b><small>I-40 / WEST · SIMULATED</small></span></button><button class="incident" data-focus="lascruces"><i class="sev cyan"></i><span><b>LEO LATENCY</b><small>SOUTHERN NM · SIMULATED</small></span></button></div>
+        </aside>
+      </div>
+      <div class="source-bar"><span>AUTHORITATIVE / PUBLIC SOURCES</span><a href="https://maps.connect.nm.gov/" target="_blank" rel="noopener">NM OBAE MAP ↗</a><a href="https://broadbandmap.fcc.gov/" target="_blank" rel="noopener">FCC BROADBAND MAP ↗</a><a href="https://broadbandmap.fcc.gov/data-download" target="_blank" rel="noopener">FCC DATA DOWNLOAD ↗</a><a href="https://www.fcc.gov/network-outage-reporting-system-nors" target="_blank" rel="noopener">FCC NORS ↗</a><a href="https://starlink.com/networkupdate" target="_blank" rel="noopener">STARLINK UPDATE ↗</a></div>
+    </section>
+
+    <section class="aizia" id="trust">
+      <div class="aizia-symbol trust-symbol" aria-hidden="true"><span>Z</span><b>✓</b><span>TRUST</span></div>
+      <div class="aizia-copy">
+        <p class="section-no">05 / Trust Center</p>
+        <h2>Trust is <em>always on.</em></h2>
+        <p class="lead">Security, accessibility, provenance and human accountability are production requirements—not final-stage paperwork.</p>
+        <p>ZiaWolf aligns delivery to NIST CSF and RMF principles, Zero Trust patterns, secure software development and transparent AI use. Deployments remain portable and agency-controlled.</p>
+        <div class="principles"><span>HUMAN APPROVAL</span><span>SECURE SDLC</span><span>AUDITABLE AI</span><span>WCAG ACCESSIBILITY</span><span>DATA PROVENANCE</span><span>VENDOR INDEPENDENCE</span></div>
+      </div>
+    </section>
+
+    <section class="factory" id="crew">
+      <div class="section-head"><p class="section-no">06 / Accountable Crew</p><h2>Human intent.<br>Machine velocity.</h2><p>AI augments the craft. Named people own the outcome.</p></div>
+      <div class="agent-board" id="agentBoard" aria-label="AI software factory roles"></div>
+      <div class="terminal"><div class="terminal-bar"><span>ZIAIQ // ACCOUNTABILITY MATRIX</span><span class="terminal-status">● READY</span></div><div id="terminalOutput">&gt; Every AI role is paired with an accountable human counterpart.<br>&gt; Every release requires evidence and approval.<br>&gt; Select a role above to inspect the crew.</div></div>
+    </section>
+
+    <section class="challenge" id="challenge">
+      <div><p class="section-no">07 / Modernization Challenge</p><h2>Bring us the<br><em>broken process.</em></h2><p>Start with one consequential workflow. We will frame the users, systems, evidence, risks and smallest credible pilot.</p></div>
+      <form id="challengeForm">
+        <label>Agency or organization<input name="organization" autocomplete="organization" placeholder="Who owns the mission?"></label>
+        <label>Workflow to modernize<textarea name="workflow" rows="3" placeholder="What is slow, risky or hard to navigate?" required></textarea></label>
+        <label>Primary outcome<select name="outcome"><option>Reduce processing time</option><option>Improve public service</option><option>Modernize a legacy system</option><option>Secure a critical workflow</option><option>Connect documents, data and GIS</option></select></label>
+        <button type="submit">Generate pilot brief <span>↗</span></button>
+        <p class="form-note" id="formNote">This prototype keeps entries in your browser and does not transmit agency information.</p>
+      </form>
+    </section>
+
+    <section class="field-manual" id="tips">
+      <div class="section-head"><p class="section-no">08 / ZiaWolf Field Manual</p><h2>Pragmatic signals<br>for builders.</h2><p>Searchable engineering guidance adapted to the ZIAIQ delivery lifecycle.</p></div>
+      <div class="manual-console">
+        <div class="manual-controls">
+          <label for="tipSearch">Search the field manual</label>
+          <div class="manual-search"><span aria-hidden="true">⌕</span><input id="tipSearch" type="search" placeholder="Search craft, testing, teams…" autocomplete="off"></div>
+          <div class="manual-filters" id="tipFilters" aria-label="Filter engineering tips">
+            <button class="active" data-tip-filter="all">All signals</button>
+            <button data-tip-filter="craft">Craft</button>
+            <button data-tip-filter="design">Design</button>
+            <button data-tip-filter="delivery">Delivery</button>
+            <button data-tip-filter="quality">Quality</button>
+            <button data-tip-filter="teams">Teams</button>
+          </div>
+          <p><span id="tipCount">00</span> FIELD NOTES MATCHED</p>
+        </div>
+        <div class="tips-grid" id="tipsGrid" aria-live="polite"></div>
+        <p class="tips-empty" id="tipsEmpty" hidden>No field notes match that signal. Try another term or filter.</p>
+      </div>
+      <div class="manual-checklists">
+        <article><span>CHECKLIST 01</span><h3>Program deliberately.</h3><ul><li>Proceed from a visible plan.</li><li>Document and test assumptions.</li><li>Rely only on evidence.</li><li>Refuse accidental complexity.</li></ul></article>
+        <article><span>CHECKLIST 02</span><h3>Debug the system.</h3><ul><li>Separate symptoms from causes.</li><li>Reproduce with real conditions.</li><li>Explain the failure out loud.</li><li>Turn every found bug into a test.</li></ul></article>
+        <article><span>CHECKLIST 03</span><h3>Release with confidence.</h3><ul><li>Validate mission outcomes.</li><li>Test recovery and exhaustion.</li><li>Verify security and accessibility.</li><li>Keep rollback observable.</li></ul></article>
+      </div>
+    </section>
+
+    <section style="padding:clamp(4rem,8vw,8rem) clamp(1.25rem,7vw,8rem);background:radial-gradient(circle at 85% 0,rgba(82,226,208,.12),transparent 32%),#070d10;border-block:1px solid rgba(82,226,208,.25)">
+      <div style="max-width:980px"><p class="section-no">NEW FIELD BRIEF / 25 AUG 2026</p><h2 style="margin:.2em 0;font:400 clamp(3rem,7vw,7rem)/.92 Georgia,serif;color:#fff">AI: Deep Down<br>the Rabbit Hole</h2><blockquote style="margin:1.8rem 0;padding-left:1.2rem;border-left:2px solid #e4ad43;color:#e4ad43;font:italic clamp(1.2rem,2.4vw,2rem)/1.45 Georgia,serif">The old technique attacked one mind inside one controlled room. The AI version can attack an entire society inside a personalized reality.</blockquote><p style="max-width:760px;color:#aebfc0;line-height:1.8">A ZIAWOLF analysis of confusion architecture, synthetic consensus, epistemic exhaustion, and the discipline required to preserve human judgment. Anchor the claim. Trace the source. Verify authority. Slow the irreversible.</p><a href="https://gavinlujan.com/ai-deep-down-rabbit-hole.html" style="display:inline-block;margin-top:1rem;padding:.8rem 1rem;border:1px solid #52e2d0;color:#bcefe8;text-decoration:none;font:700 .7rem ui-monospace,monospace;letter-spacing:.13em">READ THE GAVIN LUJAN BRIEF ↗</a></div>
+    </section>
+
+    <section class="nightshade">
+      <p>JACK NIGHTSHADE // AFTER HOURS</p>
+      <blockquote>“Build the thing that still makes sense when the neon burns out.”</blockquote>
+      <span>SHADOWLOFT × ZIAWOLF / NEW MEXICO</span>
+    </section>
+  <section class="zw-doctrine" id="ziawolf-way" aria-labelledby="zw-title">
+  <div class="zw-sun" aria-hidden="true"><i></i><b></b></div>
+  <div class="zw-copy"><p class="zw-kicker">GUARDIAN OF SIGNAL · PROTECTOR OF PARADISE</p><h2 id="zw-title">The ZIAWOLF Canon</h2><blockquote>Quiet strength. Complete preparation. Decisive entry.</blockquote><p>A New Mexico doctrine of technology, story and stewardship—from the high desert to the stars.</p>
+  <div class="zw-links"><a href="https://gavinlujan.com">GAVIN LUJAN</a><a href="https://ziawolf.com">ZIAWOLF</a><a href="https://avanyu.tech">AVANYU.TECH</a><a href="https://avanyu.cloud">AVANYU.CLOUD</a></div></div>
+  <div class="zw-cards"><article><span>01</span><h3>GUARD THE MISSION</h3><p>Security is not fear. It is the disciplined creation of trust.</p></article><article><span>02</span><h3>READ THE TERRAIN</h3><p>Sun Tzu meets systems thinking: understand flow, incentives and consequence.</p></article><article><span>03</span><h3>LEAVE GOOD TRACKS</h3><p>Technology must strengthen people, place and the generations that follow.</p></article></div>
+</section>
+</main>
+
+  <footer><a class="wordmark" href="#top"><span class="mark">Z</span> ZIA<span>WOLF</span></a><p>Agile AI Software Factory<br>New Mexico · MMXXVI</p><p class="signoff">We protect what matters.<br>Human judgment stays in command.</p></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="site.js"></script>
+<a href="tao-of-ziawolf.html" aria-label="Read The Tao of ZiaWolf sovereign AI governance canon" style="position:fixed;right:18px;bottom:18px;z-index:9999;padding:11px 15px;border:1px solid #55e2ce;border-radius:999px;background:rgba(3,7,6,.94);color:#e9f2ed;text-decoration:none;font:700 11px/1.2 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;box-shadow:0 8px 28px rgba(0,0,0,.45)">Tao of ZiaWolf</a>
+<aside aria-label="New AI governance publications" style="position:fixed;right:18px;bottom:18px;z-index:9999;max-width:310px;padding:13px 16px;border:1px solid rgba(114,226,189,.65);background:rgba(5,8,7,.96);box-shadow:0 12px 34px rgba(0,0,0,.35);font:700 11px/1.6 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase;backdrop-filter:blur(12px)"><div style="color:#e7b966;margin-bottom:5px">New · AI Governance</div><a href="friday-security-brief-2026-09-04.html" style="display:block;color:#edf3ef;text-decoration:none">Expanded Security Brief →</a><a href="draft-ai-policy.html" style="display:block;color:#72e2bd;text-decoration:none">Draft AI Policy →</a></aside>
+<aside aria-label="AI use disclosure" style="margin:1rem auto;padding:.85rem 1rem;width:min(1100px,calc(100% - 2rem));border:1px solid rgba(82,226,208,.32);background:rgba(5,12,14,.92);color:#a9bbbc;font:600 12px/1.55 ui-monospace,monospace;letter-spacing:.04em"><strong style="color:#52e2d0">HUMAN-ACCOUNTABLE AI</strong> · Generative AI may assist research, analysis, writing, code and visualization. Gavin Lujan verifies material sources and retains responsibility for methodology, conclusions and final publication. <a href="ai-disclosure.html" style="color:#e4ad43">Read the AI Use Disclosure →</a></aside><aside data-weekly-briefs aria-label="Latest executive briefs" style="position:fixed;right:18px;bottom:18px;z-index:9999;max-width:300px;padding:13px 16px;border:1px solid rgba(114,226,189,.65);background:rgba(5,8,7,.96);box-shadow:0 12px 34px rgba(0,0,0,.35);font:700 11px/1.65 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase"><div style="color:#edf3ef;margin-bottom:4px">New · 2 Oct 2026</div><a href="security-briefs.html" style="display:block;color:#72e2bd;text-decoration:none">Security Brief →</a><a href="briefs-archive.html" style="display:block;color:#e7b966;text-decoration:none">Archive →</a></aside>
+</body>
+</html>
